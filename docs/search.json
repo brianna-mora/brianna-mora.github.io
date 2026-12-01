@@ -1,0 +1,21 @@
+{
+  "articles": [
+    {
+      "path": "about.html",
+      "title": "About this site",
+      "description": "Some additional details about the website",
+      "author": [],
+      "contents": "\n\n\n\n",
+      "last_modified": "2026-12-01T19:32:17+00:00"
+    },
+    {
+      "path": "index.html",
+      "title": "Brianna Mora",
+      "description": "A personal website by a student at Santa Barbara City College.\n",
+      "author": [],
+      "contents": "\nWelcome\nHi! My name is Brianna Mora. I am a student at Santa Barbara City College.\nI am interested in kinesiology and sports medecine .\nA question I care about\nA topic that matters to me is sports safety. I just recently watched a documentary about Mike Webster and his NFL career. He suffered major brain trauma due to reoccurring hits to his head during games. He died young at around age 50 and suffered from brain disease like alzheimers. Growing up I participated in a lot of sports and found safety to be such an important part, without regulations, sports can be dangerous and harmful to the human body.\nSomething I have learned with data\nIn PSY 150, I have learned about p values and correlation coefficients. Both of these are useful when examining correlations between two variables. The p-value has cutoffs, like 0.5, if a p value in a study is greater than 0.5 then it is likely not significant and more like of being due to random chance. The correlation coefficient ranges from 0 to 1, the closer it is to 0, the more significant.\nSee my work on GitHub\n\n\n\n",
+      "last_modified": "2026-12-01T19:32:18+00:00"
+    }
+  ],
+  "collections": []
+}
